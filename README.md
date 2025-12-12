@@ -1,7 +1,5 @@
 # AegisRecon
 
-[![Build Status](https://github.com/kareemharimech7-max/AegisRecon/actions/workflows/build.yml/badge.svg)](https://github.com/kareemharimech7-max/AegisRecon/actions)
-[![Release](https://img.shields.io/github/v/release/kareemharimech7-max/AegisRecon?color=blue)](https://github.com/kareemharimech7-max/AegisRecon/releases)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![dotnet](https://img.shields.io/badge/dotnet-net10.0-512BD4.svg)](https://dotnet.microsoft.com/)
 
@@ -45,3 +43,4 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 For questions or suggestions, open an issue in the repository.
 
 ---
+
